@@ -1,0 +1,79 @@
+    <style id="loadercss">
+        @keyframes pulse {
+            0% {
+                opacity: 0.1;
+            }
+
+            20% {
+                opacity: 0.8;
+            }
+
+            100% {
+                opacity: 0.1;
+            }
+        }
+
+        .loader_cl svg path {
+            animation-duration: 1s;
+            animation-name: pulse;
+            animation-iteration-count: infinite;
+            color: #FFF;
+        }
+
+        .loader_cl .bb-7 {
+            animation-delay: -1s;
+            color: #FEC733;
+        }
+
+        .loader_cl .bb-6 {
+            animation-delay: -0.875s;
+        }
+
+        .loader_cl .bb-5 {
+            animation-delay: -0.75s;
+        }
+
+        .loader_cl .bb-4 {
+            animation-delay: -0.625s;
+            color: #EC4952;
+        }
+
+        .loader_cl .bb-3 {
+            animation-delay: -0.5s;
+            color: #EC4952;
+        }
+
+        .loader_cl .bb-2 {
+            animation-delay: -0.375s;
+        }
+
+        .loader_cl .bb-1 {
+            animation-delay: -0.25s;
+        }
+
+        .loader_cl .bb-0 {
+            animation-delay: -0.125s;
+            color: #FEC733;
+        }
+    </style>
+    <div id="loader" class="loader_cl" style="position: fixed; top:0; left:0; width:100%; height:100%; z-index:9999; background-color: black;height: 100vh;width: 100%;display: flex; justify-content: center; align-items: center;">
+        <svg viewBox="0 0 866 866" xmlns="http://www.w3.org/2000/svg" width="100">
+            <path class="bb-0" d="M142.327 112.062C214.1 47.017 307.79 5.714 411 .55V410.5H280.346c-8.144-184.333-121.358-284.64-138.02-298.438z" fill="currentColor" />
+            <path class="bb-1" d="M111.104 143.388C46.716 214.908 5.822 307.995.574 410.5h235.893c-7.19-145.817-109.942-251.965-125.363-267.112z" fill="currentColor" />
+            <path class="bb-2" d="M110.902 722.388C46.422 650.666 5.552 557.292.524 454.5h235.788c-8.297 149.66-114.564 257.273-125.41 267.888z" fill="currentColor" />
+            <path class="bb-3" d="M141.633 753.308C213.497 818.716 307.458 860.268 411 865.45V454.5H280.354c-8.297 189.4-127.334 289.638-138.72 298.808z" fill="currentColor" />
+            <path class="bb-4" d="M723.222 754.346C651.507 819.156 557.992 860.296 455 865.45V454h129.39c7.743 190.638 127.705 291.398 138.832 300.346z" fill="currentColor" />
+            <path class="bb-5" d="M754.06 723.538C819.244 651.55 860.555 557.54 865.5 454H628.416c7.704 151.184 115.666 259.807 125.644 269.538z" fill="currentColor" />
+            <path class="bb-6" d="M754.82 143.302C819.145 214.716 860.042 307.652 865.4 410H628.418c8.043-149.258 115.93-256.613 126.4-266.698z" fill="currentColor" />
+            <path class="bb-7" d="M723.687 112.075C651.91 47.022 558.217 5.715 455 .55V410h129.53c8.944-188.743 128.016-288.947 139.157-297.925z" fill="currentColor" />
+        </svg>
+    </div>
+
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('loader');
+            if (loader) {
+                loader.style.display = 'none';
+            }
+        });
+    </script>

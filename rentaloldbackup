@@ -1,0 +1,108 @@
+<?php
+
+namespace App\Http\Controllers\Admin;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+use App\Models\Rental;
+use App\Models\Vehicle;
+use Carbon\Carbon;
+
+class RentalController extends Controller
+{
+    public function index()
+    {
+        $rentals = Rental::with('vehicle')
+            ->orderBy('start_date', 'desc')
+            ->paginate(15);
+
+        return view('admin.rentals.index', compact('rentals'));
+    }
+
+
+    public function show(Rental $rental)
+    {
+        $rental->load('vehicle');
+        return view('admin.rentals.show', compact('rental'));
+    }
+
+
+    public function create()
+    {
+        $vehicles = Vehicle::where('status', 'active')
+            ->whereDoesntHave('activeRental')
+            ->get();
+
+        return view('admin.rentals.create', compact('vehicles'));
+    }
+
+    public function store(Request $request)
+    {
+        $validated = $request->validate([
+            'vehicle_id' => 'required|exists:vehicles,id',
+            'customer_name' => 'required|string|max:100',
+            'customer_phone' => 'required|string|max:20',
+            'customer_license' => 'nullable|string|max:50',
+            'start_date' => 'required|date',
+            'end_date' => 'required|date|after:start_date',
+            'daily_rate' => 'required|numeric|min:0',
+            'notes' => 'nullable|string',
+        ]);
+
+        $vehicle = Vehicle::findOrFail($validated['vehicle_id']);
+        $validated['start_km'] = $vehicle->current_km;
+
+        $days = Carbon::parse($validated['start_date'])->diffInDays(Carbon::parse($validated['end_date']));
+        $validated['total_amount'] = $days * $validated['daily_rate'];
+
+        $rental = new Rental($validated);
+        $rental->calculateShares();
+        $rental->save();
+
+        return redirect()->route('rentals.index')
+            ->with('success', 'Rental created successfully.');
+    }
+
+    public function complete(Rental $rental)
+    {
+        return view('admin.rentals.complete', compact('rental'));
+    }
+
+    public function finalize(Request $request, Rental $rental)
+    {
+        $validated = $request->validate([
+            'end_km' => 'required|integer|min:' . $rental->start_km,
+            'actual_end_date' => 'required|date',
+            'additional_charges' => 'nullable|numeric|min:0',
+            'notes' => 'nullable|string',
+        ]);
+
+        $rental->update([
+            'end_km' => $validated['end_km'],
+            'end_date' => $validated['actual_end_date'],
+            'status' => 'completed',
+            'notes' => $validated['notes'],
+        ]);
+
+        // Update vehicle's current KM
+        $rental->vehicle->update(['current_km' => $validated['end_km']]);
+
+        // Recalculate total if additional charges
+        if (!empty($validated['additional_charges'])) {
+            $rental->total_amount += $validated['additional_charges'];
+            $rental->calculateShares();
+            $rental->save();
+        }
+
+        return redirect()->route('rentals.show', $rental)
+            ->with('success', 'Rental completed successfully.');
+    }
+
+    public function destroy(Rental $rental)
+    {
+        $rental->delete();
+
+        return redirect()->route('rentals.index')
+            ->with('success', 'rental deleted successfully.');
+    }
+}

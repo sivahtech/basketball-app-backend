@@ -1,0 +1,568 @@
+
+
+
+
+  2025-09-23 09:02:20 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:02:20 App\Jobs\SendDraftReminderNotification .... 46.27ms DONE
+  2025-09-23 09:02:51 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:02:51 App\Jobs\SendDraftReminderNotification .... 10.16ms DONE
+  2025-09-23 09:08:18 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:08:18 App\Jobs\SendDraftReminderNotification .... 13.09ms DONE
+  2025-09-23 09:09:18 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:09:18 App\Jobs\SendDraftReminderNotification .... 11.53ms DONE
+  2025-09-23 09:14:46 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:14:46 App\Jobs\SendDraftReminderNotification .... 10.45ms DONE
+  2025-09-23 09:16:04 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:16:04 App\Jobs\SendDraftReminderNotification .... 11.10ms DONE
+  2025-09-23 09:16:19 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:16:19 App\Jobs\SendDraftReminderNotification .... 12.79ms DONE
+  2025-09-23 09:24:14 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:24:14 App\Jobs\SendDraftReminderNotification .... 13.59ms DONE
+  2025-09-23 09:24:29 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:24:29 App\Jobs\SendDraftReminderNotification .... 10.13ms DONE
+
+  2025-09-23 09:46:44 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:46:44 App\Jobs\SendDraftReminderNotification .... 38.06ms DONE
+  2025-09-23 09:46:47 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:46:47 App\Jobs\SendDraftReminderNotification ..... 9.55ms DONE
+  2025-09-23 09:51:02 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 09:51:02 App\Jobs\SendDraftReminderNotification .... 12.09ms DONE
+  2025-09-23 10:21:20 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:21:20 App\Jobs\SendDraftReminderNotification .... 10.39ms DONE
+  2025-09-23 10:24:23 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:24:23 App\Jobs\SendDraftReminderNotification .... 10.59ms DONE
+  2025-09-23 10:24:23 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:24:23 App\Jobs\SendDraftReminderNotification .... 10.09ms DONE
+  2025-09-23 10:24:23 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:24:23 App\Jobs\SendDraftReminderNotification ..... 9.85ms DONE
+
+  2025-09-23 10:31:52 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:31:52 App\Jobs\SendDraftReminderNotification .... 38.45ms DONE
+  2025-09-23 10:32:22 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:32:22 App\Jobs\SendDraftReminderNotification .... 11.52ms DONE
+  2025-09-23 10:34:22 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:34:22 App\Jobs\SendDraftReminderNotification .... 10.95ms DONE
+  2025-09-23 10:46:56 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:46:56 App\Jobs\SendDraftReminderNotification .... 11.91ms DONE
+  2025-09-23 10:47:14 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:47:14 App\Jobs\SendDraftReminderNotification .... 10.02ms DONE
+  2025-09-23 10:47:20 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:47:20 App\Jobs\SendDraftReminderNotification .... 11.15ms DONE
+  2025-09-23 10:50:23 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:50:23 App\Jobs\SendDraftReminderNotification .... 11.78ms DONE
+  2025-09-23 10:50:23 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:50:24 App\Jobs\SendDraftReminderNotification .... 16.49ms DONE
+  2025-09-23 10:54:48 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:54:48 App\Jobs\SendDraftReminderNotification .... 12.74ms DONE
+  2025-09-23 10:54:54 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:54:54 App\Jobs\SendDraftReminderNotification ..... 9.54ms DONE
+  2025-09-23 10:58:21 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 10:58:21 App\Jobs\SendDraftReminderNotification ..... 9.74ms DONE
+  2025-09-23 11:09:01 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:09:01 App\Jobs\SendDraftReminderNotification .... 24.05ms DONE
+  2025-09-23 11:11:10 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:11:10 App\Jobs\SendDraftReminderNotification .... 10.35ms DONE
+  2025-09-23 11:12:01 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:12:01 App\Jobs\SendDraftReminderNotification .... 10.19ms DONE
+  2025-09-23 11:20:44 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:20:44 App\Jobs\SendDraftReminderNotification .... 12.66ms DONE
+  2025-09-23 11:22:02 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:22:02 App\Jobs\SendDraftReminderNotification .... 10.68ms DONE
+  2025-09-23 11:23:02 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:23:02 App\Jobs\SendDraftReminderNotification .... 14.25ms DONE
+  2025-09-23 11:23:17 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:23:17 App\Jobs\SendDraftReminderNotification .... 11.81ms DONE
+
+  2025-09-23 11:26:01 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:26:02 App\Jobs\SendDraftReminderNotification ... 817.58ms DONE
+  2025-09-23 11:31:20 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:31:21 App\Jobs\SendDraftReminderNotification ... 414.86ms DONE
+  2025-09-23 11:33:03 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-23 11:33:03 App\Jobs\SendDraftReminderNotification ... 386.97ms DONE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  2025-09-25 18:30:01 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-25 18:30:02 App\Jobs\SendDraftReminderNotification ... 485.09ms FAIL
+  2025-09-25 18:30:02 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-25 18:30:02 App\Jobs\SendDraftReminderNotification ... 434.31ms FAIL
+  2025-09-25 18:30:02 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-25 18:30:02 App\Jobs\SendDraftReminderNotification ... 368.67ms FAIL
+
+  2025-09-25 19:34:00 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-25 19:34:01 App\Jobs\SendDraftReminderNotification ... 328.59ms FAIL
+  2025-09-25 19:34:01 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-25 19:34:01 App\Jobs\SendDraftReminderNotification ... 425.68ms FAIL
+  2025-09-25 19:34:01 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-25 19:34:02 App\Jobs\SendDraftReminderNotification ... 557.25ms FAIL
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  2025-09-26 10:00:00 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-26 10:00:02 App\Jobs\SendDraftReminderNotification ......... 1s FAIL
+  2025-09-26 10:00:02 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-26 10:00:03 App\Jobs\SendDraftReminderNotification ......... 1s FAIL
+  2025-09-26 10:00:03 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-09-26 10:00:03 App\Jobs\SendDraftReminderNotification ... 335.35ms FAIL
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  2025-10-02 12:39:31 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-10-02 12:39:31 App\Jobs\SendDraftReminderNotification ... 274.02ms FAIL
+  2025-10-02 12:39:31 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-10-02 12:39:31 App\Jobs\SendDraftReminderNotification ... 175.50ms FAIL
+  2025-10-02 12:39:31 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-10-02 12:39:31 App\Jobs\SendDraftReminderNotification ... 208.99ms FAIL
+  2025-10-02 12:40:05 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-10-02 12:40:05 App\Jobs\SendDraftReminderNotification ... 238.84ms FAIL
+  2025-10-02 12:40:05 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-10-02 12:40:05 App\Jobs\SendDraftReminderNotification ... 203.40ms FAIL
+  2025-10-02 12:40:05 App\Jobs\SendDraftReminderNotification ......... RUNNING
+  2025-10-02 12:40:05 App\Jobs\SendDraftReminderNotification ... 221.70ms FAIL
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ParseError 
+
+  syntax error, unexpected token "-", expecting "{"
+
+  at /home/lv-app/htdocs/app.mytimelogs.com/app/Console/Commands/updateTeamsStandings.php:7
+      3▕ namespace App\Console\Commands;
+      4▕ 
+      5▕ use Illuminate\Console\Command;
+      6▕ 
+  ➜   7▕ class update-teams-standings extends Command
+      8▕ {
+      9▕     /**
+     10▕      * The name and signature of the console command.
+     11▕      *
+
+      [2m+1 vendor frames [22m
+
+  2   [internal]:0
+      Composer\Autoload\ClassLoader::loadClass()
+      [2m+5 vendor frames [22m
+
+  8   /home/lv-app/htdocs/app.mytimelogs.com/artisan:13
+      Illuminate\Foundation\Application::handleCommand()
+
+
+
+   ParseError 
+
+  syntax error, unexpected token "-", expecting "{"
+
+  at /home/lv-app/htdocs/app.mytimelogs.com/app/Console/Commands/updateTeamsStandings.php:7
+      3▕ namespace App\Console\Commands;
+      4▕ 
+      5▕ use Illuminate\Console\Command;
+      6▕ 
+  ➜   7▕ class update-teams-standings extends Command
+      8▕ {
+      9▕     /**
+     10▕      * The name and signature of the console command.
+     11▕      *
+
+      [2m+1 vendor frames [22m
+
+  2   [internal]:0
+      Composer\Autoload\ClassLoader::loadClass()
+      [2m+5 vendor frames [22m
+
+  8   /home/lv-app/htdocs/app.mytimelogs.com/artisan:13
+      Illuminate\Foundation\Application::handleCommand()
+
+
+
+   ParseError 
+
+  syntax error, unexpected token "-", expecting "{"
+
+  at /home/lv-app/htdocs/app.mytimelogs.com/app/Console/Commands/updateTeamsStandings.php:7
+      3▕ namespace App\Console\Commands;
+      4▕ 
+      5▕ use Illuminate\Console\Command;
+      6▕ 
+  ➜   7▕ class update-teams-standings extends Command
+      8▕ {
+      9▕     /**
+     10▕      * The name and signature of the console command.
+     11▕      *
+
+      [2m+1 vendor frames [22m
+
+  2   [internal]:0
+      Composer\Autoload\ClassLoader::loadClass()
+      [2m+5 vendor frames [22m
+
+  8   /home/lv-app/htdocs/app.mytimelogs.com/artisan:13
+      Illuminate\Foundation\Application::handleCommand()
+
+
+
+   ParseError 
+
+  syntax error, unexpected token "-", expecting "{"
+
+  at /home/lv-app/htdocs/app.mytimelogs.com/app/Console/Commands/updateTeamsStandings.php:7
+      3▕ namespace App\Console\Commands;
+      4▕ 
+      5▕ use Illuminate\Console\Command;
+      6▕ 
+  ➜   7▕ class update-teams-standings extends Command
+      8▕ {
+      9▕     /**
+     10▕      * The name and signature of the console command.
+     11▕      *
+
+      [2m+1 vendor frames [22m
+
+  2   [internal]:0
+      Composer\Autoload\ClassLoader::loadClass()
+      [2m+5 vendor frames [22m
+
+  8   /home/lv-app/htdocs/app.mytimelogs.com/artisan:13
+      Illuminate\Foundation\Application::handleCommand()
+
